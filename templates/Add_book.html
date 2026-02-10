@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Book</title>
+
+    <!-- PWA REQUIRED -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="manifest" href="/static/manifest.json">
+    <meta name="theme-color" content="#212529">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="d-flex justify-content-center align-items-center min-vh-100">
+    <div class="card p-4 shadow w-100" style="max-width:400px;">
+        <h4 class="mb-3">➕ Add Book</h4>
+        <form method="post">
+            <input name="title" class="form-control mb-2" placeholder="Book Title" required>
+            <input name="author" class="form-control mb-2" placeholder="Author" required>
+            <input name="quantity" type="number" class="form-control mb-2" placeholder="Quantity" required>
+            <button class="btn btn-success w-100">Add</button>
+        </form>
+        <a href="/" class="btn btn-secondary w-100 mt-2">⬅ Back</a>
+    </div>
+</div>
+
+</body>
+</html>
